@@ -1,27 +1,22 @@
-# Rechtsgeschiedenis Trainer: proefversie
+# Rechtsgeschiedenis Trainer v2
 
-Een Nederlandstalige Streamlit-oefenapp met 20 vragen over het kwartet Politieke filosofie.
+## Wat is nieuw?
+- Rustige, volwassen vormgeving voor een universitaire student.
+- Kwartetten selecteren (momenteel één beschikbaar; later meerdere).
+- Kwartetkennis als standaard, aparte verdieping of combinatie.
+- Slim oefenen, alles oefenen of alleen eerdere fouten herhalen.
+- Zelfbeoordeling van open antwoorden; geen tijdsdruk.
 
-## Lokaal starten
+## Bestaande online app bijwerken
+1. Pak dit ZIP-bestand uit.
+2. Open je bestaande GitHub-repository `rechtsgeschiedenis-trainer`.
+3. Vervang daar `app.py`, `questions.json`, `requirements.txt` en `README.md` door de bestanden uit deze ZIP. Je kunt bestanden één voor één openen, via het potlood bewerken of verwijderen en opnieuw uploaden. Controleer dat ze in de hoofdmap staan.
+4. Klik op **Commit changes**. Streamlit Community Cloud zal doorgaans automatisch de bijgewerkte code ophalen. Ververs de bestaande app als de update gereed is.
 
-1. Installeer Python 3.10 of nieuwer.
-2. Open een terminal in deze map.
-3. Voer uit: `pip install -r requirements.txt`
-4. Voer uit: `streamlit run app.py`
+**Let op:** upload het ZIP-bestand niet als één bestand. Upload de vier uitgepakte bestanden. Verwijder niet je repository of je Streamlit-app.
 
-## Online delen via Streamlit Community Cloud
+## Uitbreiden met kwartetten
+Voeg objecten aan `questions.json` toe. Elke vraag heeft een unieke `id`, een `set` (kwartetnaam), `mode` (`Kwartetkennis` of `Verdieping`), `topic`, `type` (`mc` of `open`) en `q`. Meerkeuzevragen gebruiken `options`, `answer` (index vanaf 0) en `why`. Open vragen gebruiken `model` en `checks`. Nieuwe kwartetnamen verschijnen automatisch in de selectie.
 
-1. Maak een GitHub-repository en upload `app.py`, `questions.json` en `requirements.txt` in de hoofdmap.
-2. Ga naar https://share.streamlit.io/ en meld je aan met GitHub.
-3. Kies **Create app**, selecteer de repository en stel `app.py` in als entrypoint.
-4. Publiceer de app en deel de gegenereerde link met je dochter.
-
-Let op: publiceer geen privégegevens of beschermd studiemateriaal in een openbare repository. Controleer de actuele privacy- en toegangsinstellingen van Streamlit voordat je publiceert.
-
-## Voortgang
-
-De app bewaart voortgang in de actieve sessie. Download regelmatig `mijn_voortgang.json` via de zijbalk en laad dit bij een volgende sessie weer in. Er is nog geen account, cloudopslag of synchronisatie tussen apparaten. Voor blijvende online voortgang is in een volgende versie een database met authenticatie nodig.
-
-## Inhoudelijke grenzen
-
-Gebaseerd op vier gefotografeerde kaarten uit het kwartet Politieke filosofie. De vragen zijn aanvullend geformuleerd en niet afgestemd op de officiële leerdoelen van een specifieke universiteit. Open antwoorden krijgen een modelantwoord met zelfbeoordeling, geen automatische AI-score. De adaptieve selectie weegt onbeantwoorde en fout beantwoorde vragen zwaarder; dit is nog geen volwaardig spaced-repetition-algoritme.
+## Belangrijke grenzen
+Voortgang is tijdelijk per browsersessie en kan via een JSON-bestand worden gedownload en later hersteld. De app heeft geen database, login of automatische opslag tussen bezoeken. In de modus 'Alles oefenen' start na de laatste vraag automatisch een nieuwe ronde. Open antwoorden worden door de student zelf beoordeeld. De inhoud is nog niet geverifieerd tegen officiële universitaire leerdoelen.

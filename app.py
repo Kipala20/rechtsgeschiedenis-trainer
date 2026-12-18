@@ -2,94 +2,121 @@ import json, random
 from pathlib import Path
 import streamlit as st
 
-st.set_page_config(page_title="Rechtsgeschiedenis Trainer", page_icon="📚", layout="centered")
-QUESTIONS=json.loads(Path(__file__).with_name('questions.json').read_text(encoding='utf-8'))
-BY_ID={q['id']:q for q in QUESTIONS}
-TOPICS=['Montesquieu','Sociaal contract','Volkssoevereiniteit','Natiestaat','Verbanden']
-if 'progress' not in st.session_state: st.session_state.progress={}
-if 'current' not in st.session_state: st.session_state.current=None
-if 'feedback' not in st.session_state: st.session_state.feedback=None
-if 'attempt' not in st.session_state: st.session_state.attempt=0
+st.set_page_config(page_title='Rechtsgeschiedenis | Study Studio',page_icon='⚖️',layout='centered')
+st.markdown('''<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+.stApp{background:linear-gradient(150deg,#f8f5f0,#eef3f2 65%,#f6f1ea);color:#18333a;font-family:'DM Sans',sans-serif}
+h1,h2,h3{font-family:'Playfair Display',serif!important;color:#163b3b!important}
+.block-container{max-width:860px;padding-top:2rem;padding-bottom:4rem}
+div.stButton>button[kind=primary],div.stFormSubmitButton>button[kind=primary]{background:#146c69;border:0;border-radius:12px;color:white;font-weight:700;padding:.65rem 1.4rem}
+div.stButton>button,div.stDownloadButton>button{border-radius:12px}
+[data-testid="stMetric"]{background:white;border:1px solid #e4e9e6;border-radius:16px;padding:1rem}
+.hero{padding:1.6rem 1.8rem;border-radius:22px;background:#123e43;color:#fff;margin-bottom:1.2rem;box-shadow:0 12px 35px #143d3d18}
+.hero h1{color:#fff!important;margin:0;font-size:2.5rem}.hero p{color:#d5e6e2;margin:.5rem 0 0}
+.eyebrow{color:#f4c98c;letter-spacing:.15em;font-size:.72rem;font-weight:700}
+.tag{display:inline-block;background:#e4eee9;color:#165c58;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;font-weight:700}
+</style>''',unsafe_allow_html=True)
 
-st.title('Rechtsgeschiedenis Trainer')
-st.caption('Politieke filosofie | eerstejaars rechten | oefenen zonder tijdsdruk')
-st.info('Proefversie met 20 vragen uit één kwartet. Open antwoorden beoordeel je zelf met een modelantwoord en controlepunten. Geen AI-beoordeling.')
+questions=json.loads(Path(__file__).with_name('questions.json').read_text(encoding='utf-8'))
+sets=sorted({q['set'] for q in questions})
+byid={q['id']:q for q in questions}
+for key,default in [('progress',{}),('current',None),('feedback',None),('scope',None),('previous',None)]:
+ if key not in st.session_state:st.session_state[key]=default
+
+st.markdown('<div class="hero"><span class="eyebrow">STUDY STUDIO · RECHTSGESCHIEDENIS</span><h1>Leer het recht kennen.</h1><p>Van begrippen naar inzicht. In jouw tempo, zonder klok.</p></div>',unsafe_allow_html=True)
 
 with st.sidebar:
- st.header('Jouw oefenstand')
- for topic in TOPICS:
-  qs=[q for q in QUESTIONS if q['topic']==topic]
-  done=[st.session_state.progress[q['id']] for q in qs if q['id'] in st.session_state.progress]
-  mastered=sum(1 for x in done if x['score']>=2)
-  st.write(f'**{topic}**: {mastered}/{len(qs)} voldoende beheerst')
+ st.header('Mijn voortgang')
+ completed=sum(1 for v in st.session_state.progress.values() if v['score']==2)
+ st.metric('Vragen beheerst',f'{completed} / {len(questions)}')
+ for s in sets:
+  ids=[q['id'] for q in questions if q['set']==s and q['mode']=='Kwartetkennis']
+  n=sum(st.session_state.progress.get(i,{}).get('score',-1)==2 for i in ids)
+  st.caption(f'{s}: {n}/{len(ids)} kwartetvragen beheerst')
+  st.progress(n/len(ids))
  st.divider()
- st.download_button('Bewaar mijn voortgang',json.dumps(st.session_state.progress,ensure_ascii=False,indent=2),'mijn_voortgang.json','application/json')
- uploaded=st.file_uploader('Laad eerder bewaarde voortgang',type=['json'])
- if uploaded and st.button('Voortgang herstellen'):
+ st.download_button('Voortgang opslaan',json.dumps(st.session_state.progress,ensure_ascii=False,indent=2),'mijn_voortgang.json','application/json')
+ upload=st.file_uploader('Eerder opgeslagen voortgang laden',type='json')
+ if upload and st.button('Herstel voortgang'):
   try:
-   data=json.load(uploaded)
-   if not isinstance(data,dict) or any(k not in BY_ID or not isinstance(v,dict) or v.get('score') not in (0,1,2) for k,v in data.items()): raise ValueError()
-   st.session_state.progress=data; st.session_state.current=None; st.session_state.feedback=None; st.rerun()
-  except (ValueError,json.JSONDecodeError): st.error('Dit is geen geldig voortgangsbestand.')
- st.caption('Bewaar je voortgang via de knop. Bij verversen of opnieuw openen kan de sessie verdwijnen. Upload het bestand om verder te gaan.')
+   data=json.load(upload)
+   if not isinstance(data,dict) or any(k not in byid or not isinstance(v,dict) or v.get('score') not in [0,1,2] for k,v in data.items()):raise ValueError()
+   st.session_state.progress=data;st.session_state.current=None;st.session_state.feedback=None;st.rerun()
+  except (ValueError,json.JSONDecodeError):st.error('Ongeldig voortgangsbestand.')
+ st.caption('Deze proefversie slaat niet automatisch tussen bezoeken op. Download je voortgang na het oefenen.')
 
-choice=st.selectbox('Wat wil je oefenen?',['Slim oefenen (aanbevolen)']+TOPICS)
+st.subheader('Stel je oefensessie samen')
+selected=st.multiselect('1 · Welke kwartetten?',sets,default=sets,help='Selecteer één of meer kwartetten. Nieuwe kwartetten verschijnen automatisch wanneer hun vragen zijn toegevoegd.')
+mode=st.radio('2 · Welke leerstof?', ['Kwartetkennis','Verdieping','Combinatie'],horizontal=True,help='Kwartetkennis gebruikt alleen informatie op de kaarten. Verdieping bevat aanvullende uitleg en verbanden.')
+strategy=st.radio('3 · Hoe wil je oefenen?',['Slim oefenen','Alles oefenen','Herhalen'],horizontal=True)
+st.caption('Slim oefenen geeft zwakke vragen meer kans. Alles oefenen behandelt elke beschikbare vraag eenmaal per ronde. Herhalen richt zich op eerdere fouten of gedeeltelijke antwoorden.')
 
-def pick():
- pool=[q for q in QUESTIONS if choice.startswith('Slim') or q['topic']==choice]
- # Nog niet geoefend eerst, daarna zwakke antwoorden; af en toe bekende stof.
+scope=(tuple(sorted(selected)),mode,strategy)
+if st.session_state.scope!=scope:
+ st.session_state.scope=scope;st.session_state.current=None;st.session_state.feedback=None;st.session_state.queue=[]
+
+pool=[q for q in questions if q['set'] in selected and (mode=='Combinatie' or q['mode']==mode)]
+if strategy=='Herhalen':pool=[q for q in pool if st.session_state.progress.get(q['id'],{}).get('score',2)<2]
+
+c1,c2,c3=st.columns(3)
+c1.metric('Kwartetten',len(selected));c2.metric('Vragen beschikbaar',len(pool));c3.metric('Zonder tijdslimiet','✓')
+
+def next_question():
+ if not pool:return None
+ if strategy=='Alles oefenen':
+  if not st.session_state.get('queue'):
+   st.session_state.queue=[q['id'] for q in pool];random.shuffle(st.session_state.queue)
+  return st.session_state.queue.pop()
  weights=[]
  for q in pool:
   p=st.session_state.progress.get(q['id'])
-  weights.append(5 if p is None else (7 if p['score']==0 else 4 if p['score']==1 else 1))
- return random.choices(pool,weights=weights,k=1)[0]['id']
+  weights.append(5 if p is None else {0:8,1:5,2:1}[p['score']])
+ candidates=[q for q in pool if q['id']!=st.session_state.previous] or pool
+ return random.choices(candidates,weights=[weights[pool.index(q)] for q in candidates],k=1)[0]['id']
 
-if st.session_state.current is None:
- if st.button('Start met oefenen',type='primary'):
-  st.session_state.current=pick();st.session_state.feedback=None;st.rerun()
+if not selected:st.warning('Selecteer minimaal één kwartet.')
+elif not pool:st.info('Geen vragen in deze selectie. Kies een andere oefenvorm of selecteer een ander kwartet.')
+elif st.session_state.current is None:
+ if st.button('Start mijn sessie →',type='primary'):
+  st.session_state.current=next_question();st.rerun()
 else:
- q=BY_ID[st.session_state.current]
- st.subheader(q['topic'])
- st.caption(f"Niveau {q['level']} van 3 · {'Meerkeuze' if q['type']=='mc' else 'Open vraag'}")
+ q=byid[st.session_state.current]
+ st.divider()
+ st.markdown(f'<span class="tag">{q["set"]} · {q["mode"]} · {q["topic"]}</span>',unsafe_allow_html=True)
  st.markdown('### '+q['q'])
  if st.session_state.feedback is None:
-  with st.form('answer_form'):
-   if q['type']=='mc':
-    response=st.radio('Kies een antwoord',q['options'],index=None)
-   else:
-    response=st.text_area('Jouw antwoord',height=140,placeholder='Formuleer je antwoord in eigen woorden...')
-   sent=st.form_submit_button('Controleer antwoord',type='primary')
-  if sent:
-   if not response or not str(response).strip(): st.warning('Vul eerst een antwoord in.')
-   else:
-    st.session_state.feedback=response;st.rerun()
+  with st.form('answer'):
+   if q['type']=='mc':response=st.radio('Jouw antwoord',q['options'],index=None)
+   else:response=st.text_area('Jouw antwoord',height=130,placeholder='Schrijf het in je eigen woorden...')
+   submit=st.form_submit_button('Bekijk feedback',type='primary')
+  if submit:
+   if response is None or not str(response).strip():st.warning('Vul eerst een antwoord in.')
+   else:st.session_state.feedback=response;st.rerun()
  else:
-  st.markdown('**Jouw antwoord:**')
-  st.write(st.session_state.feedback)
+  st.markdown('**Jouw antwoord**');st.write(st.session_state.feedback)
   if q['type']=='mc':
-   correct=q['options'][q['answer']]
-   good=st.session_state.feedback==correct
-   (st.success if good else st.error)('Goed!' if good else 'Nog niet goed.')
-   st.write('**Juiste antwoord:** '+correct)
-   st.write(q['explanation'])
+   good=st.session_state.feedback==q['options'][q['answer']]
+   (st.success if good else st.warning)('Goed gezien!' if good else 'Nog niet helemaal.')
+   st.write('**Correct antwoord:** '+q['options'][q['answer']]);st.write(q['why'])
    score=2 if good else 0
   else:
-   st.success('Vergelijk je antwoord met het modelantwoord. Dit is geen automatische beoordeling.')
+   st.info('Vergelijk zelf met het modelantwoord. De app beoordeelt open tekst nog niet automatisch.')
    st.write('**Modelantwoord:** '+q['model'])
-   st.write('**Controlepunten:**')
-   for c in q['criteria']: st.write('• '+c)
-   score=st.radio('Hoe volledig was je antwoord?',options=[0,1,2],format_func=lambda x:{0:'Nog niet: belangrijke onderdelen ontbreken',1:'Gedeeltelijk: de kern is er, maar niet alles',2:'Goed: alle belangrijke punten benoemd'}[x],index=None)
-  certainty=st.radio('Hoe zeker was je?', ['Ik gokte','Ik twijfelde','Ik wist het zeker'],index=None)
-  if st.button('Volgende vraag',type='primary'):
-   if score is None or certainty is None: st.warning('Kies eerst je beoordeling en zekerheid.')
+   st.write('**Let op deze punten:**')
+   for c in q['checks']:st.write('• '+c)
+   score=st.radio('Hoe volledig was je antwoord?',[0,1,2],format_func=lambda x:['Nog niet','Gedeeltelijk','Goed'][x],index=None)
+  certainty=st.radio('Hoe zeker was je?',['Ik gokte','Ik twijfelde','Ik wist het zeker'],index=None)
+  if st.button('Volgende vraag →',type='primary'):
+   if score is None or certainty is None:st.warning('Kies eerst je beoordeling en zekerheid.')
    else:
-    # Een correct antwoord met gok-zekerheid telt voorlopig als gedeeltelijk beheerst.
     adjusted=min(score,1) if certainty=='Ik gokte' else score
-    st.session_state.progress[q['id']]={'score':adjusted,'certainty':certainty,'attempts':st.session_state.progress.get(q['id'],{}).get('attempts',0)+1}
-    st.session_state.current=pick();st.session_state.feedback=None;st.session_state.attempt+=1;st.rerun()
+    old=st.session_state.progress.get(q['id'],{})
+    st.session_state.progress[q['id']]={'score':adjusted,'certainty':certainty,'attempts':old.get('attempts',0)+1}
+    st.session_state.previous=q['id'];st.session_state.feedback=None
+    st.session_state.current=next_question();st.rerun()
+ st.button('Terug naar start',on_click=lambda:st.session_state.update(current=None,feedback=None))
 
-st.divider()
-with st.expander('Over de inhoud en de proefversie'):
- st.write('Bron: de vier aangeleverde kwartetkaarten Politieke filosofie (Montesquieu, Sociaal contract, Volkssoevereiniteit en Natiestaat). De vragen zijn didactisch uitgewerkt en niet geverifieerd tegen het universitaire studieboek.')
- st.write('Let op: de kaart over de natiestaat vereenvoudigt Rousseaus positie over vertegenwoordiging. De app benoemt die nuance expliciet. Gebruik voor tentamenvoorbereiding ook de verplichte literatuur.')
- st.write('Adaptief betekent hier: onbeantwoorde en fout beantwoorde vragen krijgen een hogere kans. Er is nog geen tijdgestuurde herhaling, account of centrale opslag.')
+with st.expander('Over de bronnen en grenzen van deze versie'):
+ st.write('Kwartetkennis: vragen zijn opgesteld op basis van de vier gefotografeerde kaarten Politieke filosofie. Verdieping: aanvullende uitleg en vergelijkingen, dus niet uitsluitend de kaarttekst. Er wordt tijdens het oefenen geen webinformatie opgehaald.')
+ st.write('De kwartetkaart over de natiestaat vereenvoudigt Rousseaus positie over vertegenwoordiging. De verdieping bespreekt die nuance; de kwartetmodus toetst alleen wat de kaart zelf zegt.')
+ st.write('Momenteel is één kwartet beschikbaar. De app ondersteunt de selectie van meerdere kwartetten zodra die aan questions.json worden toegevoegd. Geen account, geen centrale database en geen automatische AI-beoordeling.')
