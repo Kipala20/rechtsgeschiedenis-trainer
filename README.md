@@ -1,22 +1,20 @@
-# Rechtsgeschiedenis Trainer v2
+# Rechtsgeschiedenis Trainer v3
 
-## Wat is nieuw?
-- Rustige, volwassen vormgeving voor een universitaire student.
-- Kwartetten selecteren (momenteel één beschikbaar; later meerdere).
-- Kwartetkennis als standaard, aparte verdieping of combinatie.
-- Slim oefenen, alles oefenen of alleen eerdere fouten herhalen.
-- Zelfbeoordeling van open antwoorden; geen tijdsdruk.
+12 kwartetten, 48 kaarten. Zonder jaartallen uit het hoofd te leren. Oefenvormen: begrippen, tijdlijn over kwartetten heen, denkers matchen, idee typen en denker typen. Vragen kunnen worden uitgesloten. Voortgang wordt in de browser opgeslagen met localStorage, indien beschikbaar.
 
-## Bestaande online app bijwerken
-1. Pak dit ZIP-bestand uit.
+## Bijwerken van je bestaande Streamlit-app
+1. Pak deze ZIP uit.
 2. Open je bestaande GitHub-repository `rechtsgeschiedenis-trainer`.
-3. Vervang daar `app.py`, `questions.json`, `requirements.txt` en `README.md` door de bestanden uit deze ZIP. Je kunt bestanden één voor één openen, via het potlood bewerken of verwijderen en opnieuw uploaden. Controleer dat ze in de hoofdmap staan.
-4. Klik op **Commit changes**. Streamlit Community Cloud zal doorgaans automatisch de bijgewerkte code ophalen. Ververs de bestaande app als de update gereed is.
+3. Upload de **vier bestanden** `app.py`, `trainer.html`, `content.json`, `requirements.txt` naar de hoofdmap. Bestaande `app.py` en `requirements.txt` vervangen. Als GitHub bestanden met dezelfde naam niet overschrijft, open het bestaande bestand en gebruik **Edit** om de inhoud te vervangen, of verwijder het oude bestand en upload de nieuwe versie.
+4. De oude `questions.json` mag blijven staan, maar wordt door v3 niet gebruikt. Ook `README.md` kun je vervangen.
+5. Klik op **Commit changes**. De bestaande Streamlit-link blijft gelijk.
 
-**Let op:** upload het ZIP-bestand niet als één bestand. Upload de vier uitgepakte bestanden. Verwijder niet je repository of je Streamlit-app.
+## Opslag
+De app gebruikt browseropslag binnen de Streamlit-component. Dit is apparaat- en browsergebonden en kan afhankelijk van browserinstellingen of de hosting van Streamlit worden geblokkeerd of gewist. Test daarom expliciet: beantwoord een vraag, sluit de tab, open de app opnieuw en controleer de voortgang. Gebruik regelmatig **Download reservekopie** en **Reservekopie herstellen**. Geen account of database. Bij een wisseling van browser, privévenster, gewiste websitegegevens of wijzigingen in de component-origin kan de opslag verloren gaan.
 
-## Uitbreiden met kwartetten
-Voeg objecten aan `questions.json` toe. Elke vraag heeft een unieke `id`, een `set` (kwartetnaam), `mode` (`Kwartetkennis` of `Verdieping`), `topic`, `type` (`mc` of `open`) en `q`. Meerkeuzevragen gebruiken `options`, `answer` (index vanaf 0) en `why`. Open vragen gebruiken `model` en `checks`. Nieuwe kwartetnamen verschijnen automatisch in de selectie.
-
-## Belangrijke grenzen
-Voortgang is tijdelijk per browsersessie en kan via een JSON-bestand worden gedownload en later hersteld. De app heeft geen database, login of automatische opslag tussen bezoeken. In de modus 'Alles oefenen' start na de laatste vraag automatisch een nieuwe ronde. Open antwoorden worden door de student zelf beoordeeld. De inhoud is nog niet geverifieerd tegen officiële universitaire leerdoelen.
+## Grenzen
+- De tekst is samengevat van de aangeleverde foto's en kan interpretaties bevatten. Vergelijk met de originele kaarten en de universitaire literatuur.
+- De tijdlijn gebruikt historische volgorde als ondersteunende kennis. Jaartallen worden niet gevraagd.
+- Een uitgesloten definitievraag verdwijnt uit alle kwartetselecties; samengestelde tijdlijn- en matchvragen kunnen afzonderlijk worden uitgesloten. Uitsluiten van een denker verwijdert beide typvormen en matching voor die denker.
+- Open antwoorden worden door de student zelf beoordeeld.
+- Nieuwe kaartgegevens kunnen in `content.json` worden toegevoegd.
