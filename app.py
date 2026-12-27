@@ -1,5 +1,4 @@
 import streamlit as st, json,random,html
-import streamlit.components.v1 as components
 from pathlib import Path
 st.set_page_config(page_title='Rechtsgeschiedenis Trainer 4',page_icon='⚖️',layout='wide')
 d=json.loads(Path(__file__).with_name('content.json').read_text(encoding='utf-8'))
@@ -9,29 +8,8 @@ if 'excluded' not in st.session_state:st.session_state.excluded=[]
 if 'question' not in st.session_state:st.session_state.question=None
 if 'feedback' not in st.session_state:st.session_state.feedback=None
 if 'last' not in st.session_state:st.session_state.last=None
-if 'storage_ready' not in st.session_state:st.session_state.storage_ready=False
-if 'storage_revision' not in st.session_state:st.session_state.storage_revision=0
-if 'selected_sets' not in st.session_state:st.session_state.selected_sets=None
-store_component=components.declare_component('rechtsgeschiedenis_browser_store',path=str(Path(__file__).with_name('browser_store')))
-state_to_save={'progress':st.session_state.progress,'excluded':st.session_state.excluded,'selected':st.session_state.selected_sets}
-loaded=store_component(state=state_to_save,revision=st.session_state.storage_revision,key='browser_store')
-if not st.session_state.storage_ready:
- if not isinstance(loaded,dict) or loaded.get('kind')!='loaded':
-  st.info('Voortgang wordt uit de browser geladen…')
-  st.stop()
- saved=loaded.get('data')
- if isinstance(saved,dict) and isinstance(saved.get('progress'),dict) and isinstance(saved.get('excluded'),list):
-  st.session_state.progress=saved['progress']
-  st.session_state.excluded=saved['excluded']
-  if isinstance(saved.get('selected'),list):st.session_state.selected_sets=saved['selected']
- st.session_state.storage_ready=True
- st.session_state.storage_available=loaded.get('available',False)
- st.rerun()
-def mark_saved():
- st.session_state.storage_revision+=1
-
 st.title('⚖️ Rechtsgeschiedenis · Study Studio')
-st.caption('Versie 4.2 · 12 kwartetten · oefententamen 2025 · zonder tijdsdruk of jaartallen stampen')
+st.caption('Versie 4.1 · 12 kwartetten · oefententamen 2025 · zonder tijdsdruk of jaartallen stampen')
 st.info('De oefenvragen zijn nieuw geformuleerd op basis van de kwartetten en het tentamen met antwoordmodel. Het tentamen is één voorbeeld, geen volledige syllabus. Open antwoorden beoordeel je zelf.')
 with st.sidebar:
  st.header('Voortgang')
@@ -44,18 +22,15 @@ with st.sidebar:
   try:
    x=json.load(file)
    if not isinstance(x.get('progress'),dict) or not isinstance(x.get('excluded'),list):raise ValueError()
-   st.session_state.progress=x['progress'];st.session_state.excluded=x['excluded'];mark_saved();st.rerun()
+   st.session_state.progress=x['progress'];st.session_state.excluded=x['excluded'];st.rerun()
   except (ValueError,KeyError):st.error('Ongeldig bestand')
- st.caption('Voortgang wordt automatisch in deze browser opgeslagen. Gebruik dezelfde browser en laptop. Download af en toe een reservekopie.')
- if not st.session_state.storage_available:st.warning('Browseropslag lijkt geblokkeerd. Download regelmatig een reservekopie.')
+ st.caption('Let op: voortgang blijft alleen in de actieve sessie. Download na het oefenen een reservekopie en herstel die de volgende keer. Er is geen account of database.')
  if st.session_state.excluded:
   with st.expander('Uitgesloten vragen terugzetten'):
    for x in list(st.session_state.excluded):
-    if st.button('Terugzetten: '+x,key='restore'+x):st.session_state.excluded.remove(x);mark_saved();st.rerun()
+    if st.button('Terugzetten: '+x,key='restore'+x):st.session_state.excluded.remove(x);st.rerun()
 sets=sorted({c['set'] for c in d['cards']})
-selected=st.multiselect('Welke kwartetten wil je oefenen?',sets,default=sets if st.session_state.selected_sets is None else [x for x in st.session_state.selected_sets if x in sets])
-if selected!=st.session_state.selected_sets:
- st.session_state.selected_sets=selected;mark_saved()
+selected=st.multiselect('Welke kwartetten wil je oefenen?',sets,default=sets)
 mode=st.selectbox('Oefenvorm',['Slim oefenen','Begrippen definiëren','Tijdlijn','Denkers matchen','Denker → idee typen','Idee → denker typen','Tentamengerichte meerkeuze','Tentamenbegrippen','Essaytraining'])
 source=st.radio('Bron voor kennisvragen',['Kwartetten','Tentamenstof','Beide'],horizontal=True,help='Tentamengerichte vragen en essaytraining gebruiken altijd de aanvullende tentamenbron.')
 if st.session_state.get('settings')!=(tuple(selected),mode,source):
@@ -94,7 +69,7 @@ def record(score):
  q=st.session_state.question
  old=st.session_state.progress.get(q['id'],{})
  st.session_state.progress[q['id']]={'score':score,'attempts':old.get('attempts',0)+1}
- mark_saved();st.session_state.question=make_question();st.session_state.feedback=None;st.rerun()
+ st.session_state.question=make_question();st.session_state.feedback=None;st.rerun()
 col1,col2=st.columns([1,1])
 with col1:
  if st.button('Start / volgende oefening',type='primary'):
@@ -110,7 +85,7 @@ q=st.session_state.question
 if q:
  st.divider();st.subheader(q.get('title','Oefenvraag'));st.markdown('### '+q['prompt'])
  if st.button('Niet relevant: uitsluiten',key='exclude'):
-  st.session_state.excluded.append(q['id']);mark_saved();st.session_state.question=None;st.session_state.feedback=None;st.rerun()
+  st.session_state.excluded.append(q['id']);st.session_state.question=None;st.session_state.feedback=None;st.rerun()
  if st.session_state.feedback is None:
   with st.form('answer'):
    if q['kind']=='mc':reply=st.radio('Kies één antwoord',q['options'],index=None)
@@ -159,4 +134,4 @@ st.divider()
 with st.expander('Over deze versie en het antwoordmodel'):
  st.write('25 nieuwe thematische meerkeuzevragen sluiten aan bij de 25 onderwerpen van het tentamen van 15 december 2025. Dit zijn geen kopieën van de originele opgaven. De twee essayalternatieven zijn verwerkt met inhoudelijke controlepunten uit het antwoordmodel.')
  st.write('De 12 kwartetten bevatten 48 beknopt samengevatte kaartbegrippen. Aanvullende tentamenbegrippen staan apart. De inhoud moet nog worden gecontroleerd tegen de officiële cursusliteratuur.')
- st.write('Vragen kunnen worden uitgesloten. De uitsluiting geldt voor dezelfde vraag-ID. Browseropslag werkt op één laptop en één browser; maak regelmatig een reservekopie.')
+ st.write('Vragen kunnen worden uitgesloten. De uitsluiting geldt voor dezelfde vraag-ID, niet automatisch voor alle andere vragen waarin hetzelfde begrip voorkomt. Voortgang wordt niet permanent bewaard zonder reservekopie.')
