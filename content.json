@@ -3,548 +3,360 @@
     {
       "id": "c001",
       "set": "Politieke filosofie",
-      "title": "Montesquieu",
-      "definition": "Franse jurist die de scheiding van wetgevende, uitvoerende en rechterlijke macht bepleitte om despotisme te voorkomen.",
-      "era": "18e eeuw",
-      "keywords": [
-        "machtenscheiding",
-        "vrijheid",
-        "onafhankelijke rechtspraak"
-      ]
+      "term": "Montesquieu",
+      "definition": "Scheiding van wetgevende, uitvoerende en rechterlijke macht om despotisme tegen te gaan."
     },
     {
       "id": "c002",
       "set": "Politieke filosofie",
-      "title": "Sociaal contract",
-      "definition": "Volgens Rousseau kan een nieuw sociaal contract een politieke gemeenschap vormen waarin burgers gezamenlijk de staat dragen.",
-      "era": "18e eeuw",
-      "keywords": [
-        "Rousseau",
-        "natuurtoestand",
-        "politieke gemeenschap"
-      ]
+      "term": "Sociaal contract",
+      "definition": "Rousseau: vrije mensen vormen gezamenlijk een politieke gemeenschap."
     },
     {
       "id": "c003",
       "set": "Politieke filosofie",
-      "title": "Volkssoevereiniteit",
-      "definition": "Het beginsel dat de politieke macht bij het volk moet liggen; de kaart noemt ook het risico van een totalitaire volksstaat.",
-      "era": "18e eeuw",
-      "keywords": [
-        "Rousseau",
-        "volk",
-        "soevereiniteit"
-      ]
+      "term": "Volkssoevereiniteit",
+      "definition": "De uiteindelijke politieke macht ligt bij het volk."
     },
     {
       "id": "c004",
       "set": "Politieke filosofie",
-      "title": "Natiestaat",
-      "definition": "Volgens de kaart vervangt volkssoevereiniteit de vorstenstaat en staat de wil van het volk centraal.",
-      "era": "18e eeuw",
-      "keywords": [
-        "volonté générale",
-        "volk",
-        "afgevaardigden"
-      ]
+      "term": "Natiestaat",
+      "definition": "De staat is verbonden met een nationale gemeenschap en de wil van het volk."
     },
     {
       "id": "c005",
       "set": "Revoluties",
-      "title": "Absolutisme",
-      "definition": "Regeringsvorm waarin de vorst de volledige macht heeft, zonder scheiding van machten; Lodewijk XIV is een voorbeeld.",
-      "era": "17e eeuw",
-      "keywords": [
-        "vorst",
-        "Lodewijk XIV",
-        "soevereiniteit"
-      ]
+      "term": "Absolutisme",
+      "definition": "Vorstelijke machtsconcentratie, bijvoorbeeld bij Lodewijk XIV."
     },
     {
       "id": "c006",
       "set": "Revoluties",
-      "title": "Franse Revolutie",
-      "definition": "Revolutionaire periode waarin de macht van Lodewijk XVI werd aangevochten en ideeën over vrijheid en gelijkheid aan invloed wonnen.",
-      "era": "eind 18e eeuw",
-      "keywords": [
-        "vrijheid",
-        "gelijkheid",
-        "Lodewijk XVI"
-      ]
+      "term": "Franse Revolutie",
+      "definition": "Omwenteling tegen het ancien régime, met vrijheid en gelijkheid als belangrijke idealen."
     },
     {
       "id": "c007",
       "set": "Revoluties",
-      "title": "Napoleon Bonaparte",
-      "definition": "Franse generaal en keizer; verspreidde revolutionaire ideeën en liet met de Code Napoléon een belangrijke codificatie na.",
-      "era": "begin 19e eeuw",
-      "keywords": [
-        "Code Napoléon",
-        "codificatie",
-        "Frankrijk"
-      ]
+      "term": "Napoleon Bonaparte",
+      "definition": "Franse machthebber die de Code Napoléon invoerde."
     },
     {
       "id": "c008",
       "set": "Revoluties",
-      "title": "1848",
-      "definition": "Revolutiegolf die in Nederland bijdroeg aan een liberale grondwetsherziening onder leiding van Thorbecke.",
-      "era": "midden 19e eeuw",
-      "keywords": [
-        "Thorbecke",
-        "grondwet",
-        "liberalisme"
-      ]
+      "term": "1848",
+      "definition": "Revolutiegolf en Nederlandse grondwetsherziening onder Thorbecke."
     },
     {
       "id": "c009",
       "set": "Procesrecht",
-      "title": "Rechtsbronnen",
-      "definition": "In de Republiek bestond een hiërarchie van lokale en andere rechtsbronnen; Romeins recht, privileges, jurisprudentie en gewoonterecht speelden een rol.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "gewoonterecht",
-        "privileges",
-        "Romeins recht"
-      ]
+      "term": "Rechtsbronnen",
+      "definition": "Gewoonterecht, privileges, jurisprudentie en Romeins recht in de Republiek."
     },
     {
       "id": "c010",
       "set": "Procesrecht",
-      "title": "Goede mannen",
-      "definition": "Vertrouwde bemiddelaars uit de lokale gemeenschap die conflicten hielpen oplossen en rechtspraak ondersteunden.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "bemiddeling",
-        "lokale gemeenschap"
-      ]
+      "term": "Goede mannen",
+      "definition": "Lokale vertrouwenspersonen die bemiddelden bij conflicten."
     },
     {
       "id": "c011",
       "set": "Procesrecht",
-      "title": "Procureurs en advocaten",
-      "definition": "In de vroegmoderne tijd ontwikkelden zich verschillende rollen: procureurs voor proceshandelingen en advocaten voor juridische argumentatie.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "proces",
-        "advocaat",
-        "procureur"
-      ]
+      "term": "Procureurs en advocaten",
+      "definition": "Verschillende rollen in procesvertegenwoordiging en juridische argumentatie."
     },
     {
       "id": "c012",
       "set": "Procesrecht",
-      "title": "Romano-canonieke procedure",
-      "definition": "Schriftelijke, inquisitoire procesvorm ontstaan uit Romeins en canoniek recht, van belang voor de ontwikkeling van procesrecht.",
-      "era": "middeleeuwen tot vroegmoderne tijd",
-      "keywords": [
-        "schriftelijk",
-        "inquisitoir",
-        "canoniek recht"
-      ]
+      "term": "Romano-canonieke procedure",
+      "definition": "Schriftelijke procesvorm beïnvloed door Romeins en canoniek recht."
     },
     {
       "id": "c013",
       "set": "Strafrecht",
-      "title": "Filips Wielant",
-      "definition": "Vlaamse rechtsgeleerde die in de late 15e en vroege 16e eeuw de strafrechtspraktijk systematisch beschreef.",
-      "era": "rond 1500",
-      "keywords": [
-        "strafproces",
-        "rechtsgeleerde"
-      ]
+      "term": "Filips Wielant",
+      "definition": "Vlaamse jurist die strafrechtspraktijk systematisch beschreef."
     },
     {
       "id": "c014",
       "set": "Strafrecht",
-      "title": "Dirk Volckertszoon Coornhert",
-      "definition": "Denker die kritiek leverde op harde straffen en meer aandacht vroeg voor oorzaken van criminaliteit en verbetering.",
-      "era": "16e eeuw",
-      "keywords": [
-        "strafrecht",
-        "menselijke maat"
-      ]
+      "term": "Dirk Volckertszoon Coornhert",
+      "definition": "Bekritiseerde harde straffen en dacht over verbetering van daders."
     },
     {
       "id": "c015",
       "set": "Strafrecht",
-      "title": "Handboek Procespraktijk",
-      "definition": "Vroegmoderne handboeken over procespraktijk, waaronder werk van Filips Wielant, hielpen rechtsgeleerden en praktijkjuristen.",
-      "era": "16e eeuw",
-      "keywords": [
-        "procespraktijk",
-        "Filips Wielant"
-      ]
+      "term": "Handboek Procespraktijk",
+      "definition": "Vroegmoderne praktische juridische handboeken."
     },
     {
       "id": "c016",
       "set": "Strafrecht",
-      "title": "Cesare Beccaria en de Klassieke richting",
-      "definition": "Beccaria pleitte voor rationele, wettelijk geregelde en proportionele straffen en bekritiseerde willekeur.",
-      "era": "18e eeuw",
-      "keywords": [
-        "proportionaliteit",
-        "legaliteit",
-        "strafrecht"
-      ]
+      "term": "Cesare Beccaria en de Klassieke richting",
+      "definition": "Rationele, proportionele, wettelijk geregelde straffen."
     },
     {
       "id": "c017",
       "set": "Rechtswetenschap",
-      "title": "Juridisch Humanisme",
-      "definition": "Renaissancebenadering die Romeinse rechtsbronnen historisch en filologisch bestudeerde in plaats van alleen latere commentaren te volgen.",
-      "era": "16e eeuw",
-      "keywords": [
-        "Romeins recht",
-        "historische bronnen"
-      ]
+      "term": "Juridisch Humanisme",
+      "definition": "Historisch en filologisch teruggaan naar Romeinse rechtsbronnen."
     },
     {
       "id": "c018",
       "set": "Rechtswetenschap",
-      "title": "Modern Natuurrecht",
-      "definition": "Stroming die recht vanuit de rede en universele beginselen probeerde te begrijpen.",
-      "era": "17e eeuw",
-      "keywords": [
-        "rede",
-        "universele beginselen"
-      ]
+      "term": "Modern Natuurrecht",
+      "definition": "Recht beredeneren vanuit algemene, universele beginselen."
     },
     {
       "id": "c019",
       "set": "Rechtswetenschap",
-      "title": "Hugo de Groot",
-      "definition": "Nederlandse rechtsgeleerde; belangrijk voor het moderne natuurrecht en het denken over oorlog en vrede.",
-      "era": "17e eeuw",
-      "keywords": [
-        "natuurrecht",
-        "oorlog en vrede"
-      ]
+      "term": "Hugo de Groot",
+      "definition": "Natuurrecht en het recht van oorlog en vrede."
     },
     {
       "id": "c020",
       "set": "Rechtswetenschap",
-      "title": "Hollandse Elegante School",
-      "definition": "Nederlandse rechtsgeleerden die Romeins recht met historische studie en plaatselijke rechtspraktijk verbonden.",
-      "era": "17e eeuw",
-      "keywords": [
-        "Romeins recht",
-        "rechtspraktijk"
-      ]
+      "term": "Hollandse Elegante School",
+      "definition": "Historische studie van Romeins recht verbonden met lokale praktijk."
     },
     {
       "id": "c021",
       "set": "Romantiek",
-      "title": "Spontane rechtsontwikkeling",
-      "definition": "Volgens de Historische School ontwikkelt recht zich geleidelijk uit de historische samenleving, niet uitsluitend via bewuste wetgeving.",
-      "era": "19e eeuw",
-      "keywords": [
-        "Historische School",
-        "geleidelijk"
-      ]
+      "term": "Spontane rechtsontwikkeling",
+      "definition": "Recht groeit geleidelijk vanuit de samenleving."
     },
     {
       "id": "c022",
       "set": "Romantiek",
-      "title": "Historische School",
-      "definition": "Rechtswetenschappelijke stroming die recht zag als historisch gegroeid en zich verzette tegen overhaaste codificatie.",
-      "era": "19e eeuw",
-      "keywords": [
-        "Savigny",
-        "Volksgeist",
-        "codificatie"
-      ]
+      "term": "Historische School",
+      "definition": "Recht als historisch gegroeid, niet zomaar maakbaar door codificatie."
     },
     {
       "id": "c023",
       "set": "Romantiek",
-      "title": "F.C. von Savigny",
-      "definition": "Duitse jurist, vertegenwoordiger van de Historische School, kritisch over onmiddellijke codificatie van Duits recht.",
-      "era": "19e eeuw",
-      "keywords": [
-        "Historische School",
-        "codificatie"
-      ]
+      "term": "F.C. von Savigny",
+      "definition": "Historische School; terughoudend met snelle codificatie."
     },
     {
       "id": "c024",
       "set": "Romantiek",
-      "title": "Volksgeist",
-      "definition": "Het idee dat recht voortkomt uit de historisch gegroeide geest en gewoonten van een volk.",
-      "era": "19e eeuw",
-      "keywords": [
-        "Historische School",
-        "gewoonte"
-      ]
+      "term": "Volksgeist",
+      "definition": "Recht verbonden met historisch gegroeide geest van het volk."
     },
     {
       "id": "c025",
       "set": "Vrede en veiligheid",
-      "title": "Congres van Wenen",
-      "definition": "Diplomatiek congres na de Napoleontische oorlogen gericht op herstel van de Europese orde en een machtsevenwicht.",
-      "era": "begin 19e eeuw",
-      "keywords": [
-        "machtsevenwicht",
-        "Napoleon"
-      ]
+      "term": "Processen van Neurenberg",
+      "definition": "Internationale processen na de Tweede Wereldoorlog."
     },
     {
       "id": "c026",
       "set": "Vrede en veiligheid",
-      "title": "Machtsevenwicht",
-      "definition": "Internationaal principe dat macht tussen staten verdeeld blijft zodat geen enkele staat overheerst.",
-      "era": "19e eeuw en later",
-      "keywords": [
-        "internationale orde",
-        "staten"
-      ]
+      "term": "Congres van Wenen",
+      "definition": "Herstel van Europese orde na Napoleon en machtsevenwicht."
     },
     {
       "id": "c027",
       "set": "Vrede en veiligheid",
-      "title": "Processen van Neurenberg",
-      "definition": "Internationale strafprocessen na de Tweede Wereldoorlog tegen leiders van het naziregime.",
-      "era": "na Tweede Wereldoorlog",
-      "keywords": [
-        "internationaal strafrecht",
-        "oorlogsmisdaden"
-      ]
+      "term": "Verenigde Naties",
+      "definition": "Internationale organisatie voor vrede en samenwerking."
     },
     {
       "id": "c028",
       "set": "Vrede en veiligheid",
-      "title": "Verenigde Naties",
-      "definition": "Internationale organisatie opgericht na de Tweede Wereldoorlog voor vrede, samenwerking en internationale veiligheid.",
-      "era": "na Tweede Wereldoorlog",
-      "keywords": [
-        "internationale samenwerking",
-        "vrede"
-      ]
+      "term": "Machtsevenwicht",
+      "definition": "Macht tussen staten verdelen om overheersing te voorkomen."
     },
     {
       "id": "c029",
       "set": "Thomistisch wereldbeeld",
-      "title": "Aristoteles",
-      "definition": "Griekse filosoof wiens denken over natuur en doelgerichtheid het werk van Thomas van Aquino beïnvloedde.",
-      "era": "Oudheid",
-      "keywords": [
-        "natuur",
-        "doelgerichtheid"
-      ]
+      "term": "Thomas van Aquino",
+      "definition": "Scholasticus die Aristoteles met christelijk denken verbond."
     },
     {
       "id": "c030",
       "set": "Thomistisch wereldbeeld",
-      "title": "Thomas van Aquino",
-      "definition": "Middeleeuwse scholastieke filosoof en theoloog die Aristoteles met christelijk denken verbond.",
-      "era": "middeleeuwen",
-      "keywords": [
-        "Aristoteles",
-        "scholastiek"
-      ]
+      "term": "Aristoteles",
+      "definition": "Griekse filosoof met invloed op scholastiek en natuurdenken."
     },
     {
       "id": "c031",
       "set": "Thomistisch wereldbeeld",
-      "title": "Restitutieleer",
-      "definition": "Leer dat een onrechtmatige daad aanleiding geeft tot herstel of teruggave van het ten onrechte verkregene.",
-      "era": "middeleeuwen",
-      "keywords": [
-        "herstel",
-        "onrecht"
-      ]
+      "term": "Restitutieleer",
+      "definition": "Herstel of teruggave na onrechtmatig handelen."
     },
     {
       "id": "c032",
       "set": "Thomistisch wereldbeeld",
-      "title": "Late scholastiek",
-      "definition": "Latere scholastieke traditie die via de rede, moraalfilosofie en natuurrecht rechtsvragen bestudeerde.",
-      "era": "late middeleeuwen en vroegmoderne tijd",
-      "keywords": [
-        "natuurrecht",
-        "rede"
-      ]
+      "term": "Late scholastiek",
+      "definition": "Scholastieke studie van moraal, rede en natuurrecht."
     },
     {
       "id": "c033",
       "set": "De Republiek der Verenigde Nederlanden",
-      "title": "Verzetsrecht",
-      "definition": "Idee dat onder bepaalde omstandigheden verzet tegen een tirannieke vorst gerechtvaardigd kan zijn.",
-      "era": "16e eeuw",
-      "keywords": [
-        "tirannie",
-        "vorst"
-      ]
+      "term": "Vrijhandel en mercantilisme",
+      "definition": "Vrijhandel tegenover staatsbescherming van handel en export."
     },
     {
       "id": "c034",
       "set": "De Republiek der Verenigde Nederlanden",
-      "title": "Plakkaat van Verlatinge",
-      "definition": "Verklaring waarmee de Staten-Generaal de gehoorzaamheid aan Filips II opzegden.",
-      "era": "late 16e eeuw",
-      "keywords": [
-        "Filips II",
-        "verzet"
-      ]
+      "term": "Staten-Generaal",
+      "definition": "Vertegenwoordiging van de gewesten."
     },
     {
       "id": "c035",
       "set": "De Republiek der Verenigde Nederlanden",
-      "title": "Staten-Generaal",
-      "definition": "Vergadering van vertegenwoordigers van gewesten, met een centrale rol in de Republiek.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "gewesten",
-        "Republiek"
-      ]
+      "term": "Plakkaat van Verlatinge",
+      "definition": "Opzegging van gehoorzaamheid aan Filips II."
     },
     {
       "id": "c036",
       "set": "De Republiek der Verenigde Nederlanden",
-      "title": "Vrijhandel en mercantilisme",
-      "definition": "Tegenover vrijhandel stond mercantilistische politiek die de eigen economie en export met staatsmaatregelen wilde versterken.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "handel",
-        "protectionisme"
-      ]
+      "term": "Verzetsrecht",
+      "definition": "Onder voorwaarden verzet tegen tiranniek gezag."
     },
     {
       "id": "c037",
       "set": "Koloniën",
-      "title": "Verenigde Oostindische Compagnie",
-      "definition": "Handelscompagnie met een monopolie op de handel met Azië, met grote politieke en economische invloed.",
-      "era": "17e eeuw",
-      "keywords": [
-        "VOC",
-        "handel",
-        "monopolie"
-      ]
+      "term": "Cultuurstelsel",
+      "definition": "Gedwongen verbouw van exportgewassen in Nederlands-Indië."
     },
     {
       "id": "c038",
       "set": "Koloniën",
-      "title": "Cultuurstelsel",
-      "definition": "Koloniaal economisch systeem waarbij boeren in Nederlands-Indië exportgewassen moesten verbouwen.",
-      "era": "19e eeuw",
-      "keywords": [
-        "Nederlands-Indië",
-        "exportgewassen"
-      ]
+      "term": "Verenigde Oostindische Compagnie",
+      "definition": "VOC: handelscompagnie met monopolie en koloniale macht."
     },
     {
       "id": "c039",
       "set": "Koloniën",
-      "title": "Slavenhandel",
-      "definition": "Handel in tot slaaf gemaakte mensen; de VOC speelde ook een rol in slavernij en dwangarbeid.",
-      "era": "koloniale tijd",
-      "keywords": [
-        "VOC",
-        "slavernij"
-      ]
+      "term": "Slavenhandel",
+      "definition": "Handel in tot slaaf gemaakte mensen."
     },
     {
       "id": "c040",
       "set": "Koloniën",
-      "title": "Onafhankelijkheidsbeweging",
-      "definition": "Beweging die streefde naar Indonesische onafhankelijkheid en leidde tot beëindiging van de Nederlandse koloniale heerschappij.",
-      "era": "20e eeuw",
-      "keywords": [
-        "Indonesië",
-        "dekolonisatie"
-      ]
+      "term": "Onafhankelijkheidsbeweging",
+      "definition": "Strijd voor onafhankelijkheid van Indonesië."
     },
     {
       "id": "c041",
       "set": "Vroegmodern Amsterdam",
-      "title": "Waag",
-      "definition": "Stedelijk instituut waar goederen werden gewogen en handelsheffingen konden worden vastgesteld.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "handel",
-        "wegen"
-      ]
+      "term": "Waag",
+      "definition": "Stedelijk instituut voor wegen en handelsheffingen."
     },
     {
       "id": "c042",
       "set": "Vroegmodern Amsterdam",
-      "title": "Spectatoriale geschriften",
-      "definition": "Tijdschriften met maatschappijkritiek en beschouwingen, soms ook over juridische kwesties.",
-      "era": "18e eeuw",
-      "keywords": [
-        "maatschappijkritiek",
-        "tijdschriften"
-      ]
+      "term": "Spectatoriale geschriften",
+      "definition": "Tijdschriften met maatschappelijke en juridische kritiek."
     },
     {
       "id": "c043",
       "set": "Vroegmodern Amsterdam",
-      "title": "Schepenbank",
-      "definition": "Stedelijk college dat bestuurlijke en rechterlijke taken kon uitoefenen.",
-      "era": "middeleeuwen en vroegmoderne tijd",
-      "keywords": [
-        "rechtspraak",
-        "stad"
-      ]
+      "term": "Schepenbank",
+      "definition": "Stedelijk college met bestuurlijke en rechterlijke taken."
     },
     {
       "id": "c044",
       "set": "Vroegmodern Amsterdam",
-      "title": "Stedelijk Republikanisme",
-      "definition": "Politieke ideeën waarin de stad en haar burgergemeenschap centraal staan in het openbaar bestuur.",
-      "era": "vroegmoderne tijd",
-      "keywords": [
-        "stad",
-        "burgerschap"
-      ]
+      "term": "Stedelijk Republikanisme",
+      "definition": "Politiek gericht op de stedelijke gemeenschap en gemeenschappelijk belang."
     },
     {
       "id": "c045",
       "set": "Habsburgs centralisatiestreven",
-      "title": "Personele unie",
-      "definition": "Een verband van verschillende juridisch zelfstandige vorstendommen die dezelfde vorst hebben. Karel V verenigde een groot deel van West-Europa in zo een personele unie.",
-      "era": "16e eeuw",
-      "keywords": [
-        "Karel V",
-        "vorstendommen",
-        "dynastie"
-      ]
+      "term": "Personele unie",
+      "definition": "Meerdere juridisch zelfstandige gebieden onder één vorst."
     },
     {
       "id": "c046",
       "set": "Habsburgs centralisatiestreven",
-      "title": "Ordonnantien",
-      "definition": "Algemene voorschriften waarmee de Habsburgse vorsten recht en bestuur wilden centraliseren. De Criminele Ordonnantien van Filips II uit 1570 waren van belang voor strafrecht en strafvordering.",
-      "era": "16e eeuw",
-      "keywords": [
-        "Filips II",
-        "centralisatie",
-        "strafrecht"
-      ]
+      "term": "Ordonnantiën",
+      "definition": "Habsburgse voorschriften gericht op uniformering van recht en bestuur."
     },
     {
       "id": "c047",
       "set": "Habsburgs centralisatiestreven",
-      "title": "Dynastieke Vorstenstaat",
-      "definition": "Een staat waarin een vorst uit een bepaalde dynastie regeert; de vorst probeert gezag en bestuur over verschillende gebieden te verenigen.",
-      "era": "middeleeuwen tot vroegmoderne tijd",
-      "keywords": [
-        "dynastie",
-        "vorst",
-        "centralisatie"
-      ]
+      "term": "Dynastieke Vorstenstaat",
+      "definition": "Vorst uit een dynastie regeert over gebieden en centraliseert bestuur."
     },
     {
       "id": "c048",
       "set": "Habsburgs centralisatiestreven",
-      "title": "Filips II",
-      "definition": "Habsburgse vorst die in de Nederlanden centralisatie van recht, rechtspraak en bestuur nastreefde. Zijn optreden droeg bij aan verzet en de Tachtigjarige Oorlog.",
-      "era": "16e eeuw",
-      "keywords": [
-        "Habsburgers",
-        "centralisatie",
-        "Tachtigjarige Oorlog"
-      ]
+      "term": "Filips II",
+      "definition": "Habsburgse vorst die in de Nederlanden centralisatie nastreefde."
+    }
+  ],
+  "thinkers": [
+    {
+      "name": "Aristoteles",
+      "idea": "Natuur, doelgerichtheid en invloed op de scholastiek"
+    },
+    {
+      "name": "Thomas van Aquino",
+      "idea": "Verbindt Aristoteles met christelijke theologie"
+    },
+    {
+      "name": "Hugo de Groot",
+      "idea": "Modern natuurrecht en oorlogsrecht"
+    },
+    {
+      "name": "Montesquieu",
+      "idea": "Scheiding van machten"
+    },
+    {
+      "name": "Rousseau",
+      "idea": "Sociaal contract en volkssoevereiniteit"
+    },
+    {
+      "name": "Filips Wielant",
+      "idea": "Systematisering van strafprocespraktijk"
+    },
+    {
+      "name": "Dirk Volckertszoon Coornhert",
+      "idea": "Kritiek op straffen en aandacht voor verbetering"
+    },
+    {
+      "name": "Cesare Beccaria",
+      "idea": "Proportionele en wettelijk bepaalde straffen"
+    },
+    {
+      "name": "F.C. von Savigny",
+      "idea": "Historische School en kritiek op vroege codificatie"
+    },
+    {
+      "name": "Thorbecke",
+      "idea": "Grondwetsherziening en ministeriële verantwoordelijkheid"
+    },
+    {
+      "name": "John Locke",
+      "idea": "Natuurrechten en gematigde monarchie"
+    },
+    {
+      "name": "Edward Coke",
+      "idea": "Common law en gemengd bestuur"
+    },
+    {
+      "name": "Thomas Paine",
+      "idea": "Zelfbestuur en kritiek op erfelijke monarchie"
+    },
+    {
+      "name": "Robespierre",
+      "idea": "Radicale opvatting van de volkswil"
+    },
+    {
+      "name": "Abraham Kuyper",
+      "idea": "Politieke partijvorming en mobilisatie van kiezers"
+    },
+    {
+      "name": "Holtius",
+      "idea": "Handelsgewoonten tegenover nationale codificatie"
+    },
+    {
+      "name": "Levy",
+      "idea": "Handelsgewoonten tegenover nationale codificatie"
     }
   ],
   "timeline": [
@@ -561,36 +373,16 @@
       "order": 1500
     },
     {
-      "name": "Juridisch Humanisme",
-      "order": 1550
-    },
-    {
       "name": "Plakkaat van Verlatinge",
       "order": 1581
-    },
-    {
-      "name": "Dirk Volckertszoon Coornhert",
-      "order": 1580
     },
     {
       "name": "Hugo de Groot",
       "order": 1625
     },
     {
-      "name": "Absolutisme",
-      "order": 1650
-    },
-    {
       "name": "Montesquieu",
       "order": 1748
-    },
-    {
-      "name": "Sociaal contract",
-      "order": 1762
-    },
-    {
-      "name": "Cesare Beccaria en de Klassieke richting",
-      "order": 1764
     },
     {
       "name": "Franse Revolutie",
@@ -605,82 +397,427 @@
       "order": 1815
     },
     {
-      "name": "Historische School",
-      "order": 1820
-    },
-    {
       "name": "1848",
       "order": 1848
-    },
-    {
-      "name": "Cultuurstelsel",
-      "order": 1850
     },
     {
       "name": "Processen van Neurenberg",
       "order": 1946
     },
     {
-      "name": "Verenigde Naties",
-      "order": 1945
-    },
-    {
-      "name": "Onafhankelijkheidsbeweging",
+      "name": "Indonesische onafhankelijkheid",
       "order": 1949
     },
     {
-      "name": "Filips II",
-      "order": 1560
+      "name": "Grondwet 1848",
+      "order": 1848
     },
     {
-      "name": "Ordonnantien",
-      "order": 1570
+      "name": "Politieke partijvorming",
+      "order": 1880
+    },
+    {
+      "name": "Algemeen kiesrecht",
+      "order": 1919
+    },
+    {
+      "name": "Codificatie begin 19e eeuw",
+      "order": 1810
     }
   ],
-  "thinkers": [
+  "exam": [
     {
-      "name": "Aristoteles",
-      "idea": "Natuur en doelgerichtheid"
+      "id": "e01",
+      "topic": "Homologatie",
+      "correct": "Het op gezag van de landsheer optekenen van gewoonterecht",
+      "wrong": [
+        "Codificatie van een volledig rechtsgebied",
+        "Bevestiging van een vonnis door een hogere rechter"
+      ],
+      "link": "Rechtsbronnen"
     },
     {
-      "name": "Thomas van Aquino",
-      "idea": "Aristoteles en christelijke theologie verbinden"
+      "id": "e02",
+      "topic": "Humanisme",
+      "correct": "Kritisch teruggaan naar bronnen, Grieks bestuderen en tolerantie belangrijk achten",
+      "wrong": [
+        "Blind gezag van traditionele autoriteiten volgen",
+        "Alleen scholastieke commentaren bestuderen"
+      ],
+      "link": "Juridisch Humanisme"
     },
     {
-      "name": "Hugo de Groot",
-      "idea": "Modern natuurrecht en recht van oorlog en vrede"
+      "id": "e03",
+      "topic": "Nederlandse Opstand",
+      "correct": "Willem van Oranje bekritiseerde Filips II met een beroep op privileges",
+      "wrong": [
+        "Napoleon beriep zich op het Plakkaat",
+        "Rousseau was stadhouder"
+      ],
+      "link": "Verzetsrecht"
     },
     {
-      "name": "Montesquieu",
-      "idea": "Scheiding van staatsmachten"
+      "id": "e04",
+      "topic": "Opkomst Republiek",
+      "correct": "Jonathan Israel benadrukte de handel in luxegoederen",
+      "wrong": [
+        "Alleen de handel in bulkgoederen",
+        "Een monopolie op alle Europese koloniën"
+      ],
+      "link": "Vrijhandel en mercantilisme"
     },
     {
-      "name": "Rousseau",
-      "idea": "Sociaal contract en volkssoevereiniteit"
+      "id": "e05",
+      "topic": "Romano-canoniek civiel proces",
+      "correct": "Het proces kon beginnen met een verzoek aan de rechtbank",
+      "wrong": [
+        "Met een strafvonnis",
+        "Met een hoger beroep"
+      ],
+      "link": "Romano-canonieke procedure"
     },
     {
-      "name": "Filips Wielant",
-      "idea": "Strafrechtspraktijk systematisch beschrijven"
+      "id": "e06",
+      "topic": "Advocaten in vroegmoderne tijd",
+      "correct": "De bewering dat advocaten uitsluitend door rijke mensen werden ingehuurd is te absoluut; procesrollen verschilden",
+      "wrong": [
+        "De overheid had uitsluitend procureurs in dienst",
+        "Iedere dief had automatisch een advocaat"
+      ],
+      "link": "Procureurs en advocaten"
     },
     {
-      "name": "Dirk Volckertszoon Coornhert",
-      "idea": "Kritiek op harde straffen en aandacht voor verbetering"
+      "id": "e07",
+      "topic": "Ordinaire en extraordinaire procedure",
+      "correct": "De termen boven en beneden verwezen naar verschillende procesvormen; boven naar extraordinaire en beneden naar ordinaire procedure",
+      "wrong": [
+        "Boven betekende altijd hoger beroep",
+        "Beneden betekende altijd cassatie"
+      ],
+      "link": "Romano-canonieke procedure"
     },
     {
-      "name": "Cesare Beccaria",
-      "idea": "Proportionele en wettelijk geregelde straffen"
+      "id": "e08",
+      "topic": "Strafrechtelijke ontwikkeling",
+      "correct": "Schuldstrafrecht betrekt de persoonlijke verwijtbaarheid bij strafrechtelijke beoordeling",
+      "wrong": [
+        "Daadstrafrecht let uitsluitend op innerlijke bedoelingen",
+        "Beide zijn synoniemen"
+      ],
+      "link": "Filips Wielant"
     },
     {
-      "name": "F.C. von Savigny",
-      "idea": "Historische School en kritiek op snelle codificatie"
+      "id": "e09",
+      "topic": "Absolutisme",
+      "correct": "Zelfs Lodewijk XIV moest rekening houden met parlementen, steden, adel en kerk",
+      "wrong": [
+        "Hij kon alle instellingen volledig negeren",
+        "De Franse Staten-Generaal keurden steeds iedere wet goed"
+      ],
+      "link": "Absolutisme"
     },
     {
-      "name": "Thorbecke",
-      "idea": "Liberale grondwetsherziening in Nederland"
+      "id": "e10",
+      "topic": "Stedelijk republikanisme",
+      "correct": "Gemeenschappelijk belang van burgers in de vroegmoderne stad staat centraal",
+      "wrong": [
+        "Alle steden willen een erfelijke koning",
+        "Politiek gaat uitsluitend om individueel eigenbelang"
+      ],
+      "link": "Stedelijk Republikanisme"
     },
     {
-      "name": "Filips II",
-      "idea": "Centralisatie van bestuur, recht en rechtspraak in de Nederlanden"
+      "id": "e11",
+      "topic": "Amerikaanse Revolutie",
+      "correct": "Representatieve democratie sluit aan bij de staatsvorm die uit de revolutie voortkwam",
+      "wrong": [
+        "Absolutisme",
+        "Feodale standenmonarchie"
+      ],
+      "link": "Natiestaat"
+    },
+    {
+      "id": "e12",
+      "topic": "Rousseau",
+      "correct": "Vrije burgers sluiten een sociaal contract en blijven als volk soeverein",
+      "wrong": [
+        "De koning is soeverein namens het volk",
+        "De vorst ontvangt alle natuurrechten"
+      ],
+      "link": "Sociaal contract"
+    },
+    {
+      "id": "e13",
+      "topic": "Strafrechtsdenkers",
+      "correct": "Hugo de Groot schreef niet het handboek procespraktijk dat aan Filips Wielant wordt gekoppeld",
+      "wrong": [
+        "Beccaria hoort bij de Klassieke Richting",
+        "Coornhert beïnvloedde het denken over straffen"
+      ],
+      "link": "Handboek Procespraktijk"
+    },
+    {
+      "id": "e14",
+      "topic": "Congres van Wenen",
+      "correct": "De Volkenbond hoort niet bij de directe begrippen van het Congres van Wenen",
+      "wrong": [
+        "Machtsevenwicht",
+        "Grootmachtenprincipe"
+      ],
+      "link": "Congres van Wenen"
+    },
+    {
+      "id": "e15",
+      "topic": "Savigny",
+      "correct": "Hij wilde codificatie pas wanneer de historische rechtsontwikkeling voldoende was voltooid",
+      "wrong": [
+        "Hij eiste onmiddellijke codificatie",
+        "Hij wees historische rechtsontwikkeling af"
+      ],
+      "link": "F.C. von Savigny"
+    },
+    {
+      "id": "e16",
+      "topic": "Germanisten",
+      "correct": "Zij bestudeerden symbolen, rituelen en gebruiken van het oude inheemse recht",
+      "wrong": [
+        "Zij beperkten zich tot Romeinse Pandekten",
+        "Zij verwierpen al het Germaanse recht"
+      ],
+      "link": "Historische School"
+    },
+    {
+      "id": "e17",
+      "topic": "Godsdienstvrijheid",
+      "correct": "In de eerste helft van de negentiende eeuw was godsdienstvrijheid niet voor alle nieuwe geloofsgroepen gelijk gewaarborgd",
+      "wrong": [
+        "Alle afgescheiden groepen hadden volledige vrijheid",
+        "Godsdienstvrijheid was toen onbeperkt"
+      ],
+      "link": "1848"
+    },
+    {
+      "id": "e18",
+      "topic": "Belgische grondwet",
+      "correct": "Ministeriële verantwoordelijkheid was een belangrijke vernieuwing in de Belgische grondwet van 1831",
+      "wrong": [
+        "Vrouwenkiesrecht",
+        "Afschaffing van alle parlementen"
+      ],
+      "link": "1848"
+    },
+    {
+      "id": "e19",
+      "topic": "Legisme",
+      "correct": "De wet wordt via logisch redeneren toegepast; wetgever en rechter hebben gescheiden rollen",
+      "wrong": [
+        "Rechters mogen altijd nieuwe wetten maken",
+        "De rechter hoeft wettelijke regels niet te volgen"
+      ],
+      "link": "Juridisch Humanisme"
+    },
+    {
+      "id": "e20",
+      "topic": "Plantagestelsel",
+      "correct": "Nederlandse ondernemingen gebruikten lokale boeren en grond voor productie en belastingopbrengsten",
+      "wrong": [
+        "Alle boeren werden eigenaar van plantages",
+        "Het stelsel verbood exportgewassen"
+      ],
+      "link": "Cultuurstelsel"
+    },
+    {
+      "id": "e21",
+      "topic": "Jonathan Israel en slavernij",
+      "correct": "Zijn verklaring van afschaffing via radicale verlichtingsideeën kan eurocentrisch worden bekritiseerd",
+      "wrong": [
+        "Hij stelde dat slavernij vanzelf verdween",
+        "Hij ontkende alle invloed van ideeën"
+      ],
+      "link": "Slavenhandel"
+    },
+    {
+      "id": "e22",
+      "topic": "Indonesische onafhankelijkheid",
+      "correct": "Internationale druk, waaronder die van de Verenigde Staten, speelde een belangrijke rol",
+      "wrong": [
+        "Nederland erkende direct zonder conflict",
+        "De VOC verleende de onafhankelijkheid"
+      ],
+      "link": "Onafhankelijkheidsbeweging"
+    },
+    {
+      "id": "e23",
+      "topic": "Klassiek liberalisme",
+      "correct": "Individuele vrijheid en subjectieve behoeften staan centraal",
+      "wrong": [
+        "Positieve vrijheid en herverdeling zijn altijd uitgangspunt",
+        "Alleen de staat bepaalt persoonlijke behoeften"
+      ],
+      "link": "1848"
+    },
+    {
+      "id": "e24",
+      "topic": "Verenigde Naties",
+      "correct": "De Veiligheidsraad heeft vijftien leden, waarvan vijf permanent",
+      "wrong": [
+        "Alle leden hebben een permanent veto",
+        "De Algemene Vergadering vereist altijd unanimiteit"
+      ],
+      "link": "Verenigde Naties"
+    },
+    {
+      "id": "e25",
+      "topic": "Nut rechtsgeschiedenis",
+      "correct": "Historische voorbeelden helpen nadenken over tiranniek gezag; monarchomachen gaven geen eenvoudig algemeen afzettingsrecht aan ieder individu",
+      "wrong": [
+        "Rechtsgeschiedenis voorspelt politieke gebeurtenissen",
+        "Het vak gaat uitsluitend over jaartallen"
+      ],
+      "link": "Verzetsrecht"
+    }
+  ],
+  "extra": [
+    {
+      "term": "Legisme",
+      "definition": "De opvatting dat de rechter de geschreven wet logisch toepast en dat wetgever en rechter duidelijk gescheiden taken hebben."
+    },
+    {
+      "term": "Rechtssociologie",
+      "definition": "Benadering van recht als sociaal verschijnsel, bestudeerd in relatie tot de maatschappij."
+    },
+    {
+      "term": "Lindenbaum/Cohen",
+      "definition": "Arrest waarin maatschappelijke betamelijkheid relevant werd voor de beoordeling van onrechtmatige daad."
+    },
+    {
+      "term": "Paul Scholten",
+      "definition": "Rechtsgeleerde die het gewetensoordeel van de rechter benadrukte."
+    },
+    {
+      "term": "Eduard Meijers",
+      "definition": "Jurist die recht zag als instrument om de samenleving doelgericht te organiseren."
+    },
+    {
+      "term": "Edward Coke",
+      "definition": "Verdedigde de Engelse common law en gemengd bestuur."
+    },
+    {
+      "term": "John Locke",
+      "definition": "Dacht over natuurrechten op leven, vrijheid en bezit en een begrensde overheid."
+    },
+    {
+      "term": "Willem III",
+      "definition": "Stadhouder in de Republiek en koning van Engeland na de Glorious Revolution."
+    },
+    {
+      "term": "Germanisten",
+      "definition": "Rechtsgeleerden die inheemse Germaanse tradities en rituelen bestudeerden."
+    },
+    {
+      "term": "Industriële Revolutie",
+      "definition": "Economische en maatschappelijke omwenteling met problemen rond arbeid, huisvesting en gezondheid."
+    },
+    {
+      "term": "Thomas Paine",
+      "definition": "Zelfbestuur, kritiek op erfelijke monarchie en no taxation without representation."
+    },
+    {
+      "term": "Robespierre",
+      "definition": "Radicale opvatting van de volkswil tijdens de Franse Revolutie."
+    },
+    {
+      "term": "Abraham Kuyper",
+      "definition": "Politieke mobilisatie van de achterban en de Anti-Revolutionaire Partij."
+    },
+    {
+      "term": "Holtius",
+      "definition": "Handelsrechtelijke kritiek op nationale codificaties die internationale handelsgewoonten negeren."
+    },
+    {
+      "term": "Levy",
+      "definition": "Handelsrechtelijke kritiek op codificatie vanuit de praktijk van internationale handel."
+    },
+    {
+      "term": "Last en ruggespraak",
+      "definition": "Vertegenwoordigers stemmen met mandaat en overleg met degenen die zij vertegenwoordigen."
+    },
+    {
+      "term": "Getrapte verkiezing",
+      "definition": "Kiezers kiezen een orgaan dat vervolgens vertegenwoordigers kiest."
+    },
+    {
+      "term": "Censuskiesrecht",
+      "definition": "Kiesrecht afhankelijk van een vermogens- of belastingcriterium."
+    },
+    {
+      "term": "Ministeriële verantwoordelijkheid",
+      "definition": "Ministers zijn politiek verantwoordelijk voor het regeringshandelen."
+    },
+    {
+      "term": "Homologatie",
+      "definition": "Het op gezag van de landsheer optekenen of bevestigen van gewoonterecht."
+    },
+    {
+      "term": "Open normen",
+      "definition": "Wettelijke bepalingen die ruimte laten voor maatschappelijke opvattingen en omstandigheden."
+    },
+    {
+      "term": "Algemeen kiesrecht",
+      "definition": "Kiesrecht dat niet meer afhankelijk is van een census; uitbreiding vond stapsgewijs plaats."
+    }
+  ],
+  "essays": [
+    {
+      "title": "Onrechtmatige daad, industrialisatie en rechtssociologie",
+      "prompt": "Leg de historische ontwikkelingslijn uit van de Industriële Revolutie via rechtssociologie en rechtspraak naar artikel 6:162 BW. Bespreek de middenweg tussen legisme en rechtssociologie.",
+      "rubric": [
+        "Industriële Revolutie: kinderarbeid, huisvesting en gezondheidszorg",
+        "Rechtssociologie: recht als sociaal verschijnsel, niet alleen abstracte begrippen",
+        "Rechtspraak: aanvankelijk legistische benadering; Lindenbaum/Cohen en maatschappelijke betamelijkheid",
+        "Middenweg: Paul Scholten of Eduard Meijers",
+        "Codificatie in het nieuwe Burgerlijk Wetboek van 1992"
+      ],
+      "source": "Antwoordmodel essayalternatief 1"
+    },
+    {
+      "title": "Nederlandse Opstand en Glorious Revolution",
+      "prompt": "Vergelijk waarom de Nederlandse Opstand uitmondde in een republiek en de Glorious Revolution in een monarchie. Bespreek gewoonterecht, schrijvers, grondrechten en de positie van stadhouder en koning.",
+      "rubric": [
+        "Habsburgse centralisatie, privileges en verzetsrecht",
+        "Plakkaat van Verlatinge, zoektocht naar vorst en provinciale soevereiniteit",
+        "Stadhouder en raadspensionaris in de Republiek",
+        "Edward Coke: common law en gemengd bestuur",
+        "John Locke: natuurrechten en sociaal contract",
+        "Willem III, Jacobus II en Bill of Rights"
+      ],
+      "source": "Antwoordmodel essayalternatief 2"
+    },
+    {
+      "title": "Volksvertegenwoordiging van Republiek tot algemeen kiesrecht",
+      "prompt": "Leg uit hoe de vertegenwoordiging van burgers veranderde van de Republiek via de Amerikaanse en Franse Revolutie, 1815 en de Grondwet van 1848 tot politieke partijen en algemeen kiesrecht.",
+      "rubric": [
+        "Republiek: adel en steden in gewestelijke Staten; last en ruggespraak; Staten-Generaal met algemene stemmen en feitelijk veto van Holland.",
+        "Amerikaanse Revolutie: zelfbestuur, no taxation without representation, Thomas Paine; Rousseau en volkssoevereiniteit; Franse Revolutie met verschillende representatieopvattingen.",
+        "1815–1848: algemeen belang, zelfstandige oordeelsvorming vertegenwoordigers, getrapt gekozen Tweede Kamer, door koning benoemde Eerste Kamer.",
+        "1848: direct censuskiesrecht voor Tweede Kamer, Provinciale Staten en gemeenteraad via districten; ministeriële verantwoordelijkheid, budgetrecht, enquête en amendement.",
+        "Tweede helft negentiende eeuw: politieke partijen, Kuyper en Anti-Revolutionaire Partij; algemeen kiesrecht 1917/1919.",
+        "Mogelijke verdieping: Doelisten, patriotten, stedelijk republikanisme, Franse tijd, Schoolstrijd en Pacificatie van 1917."
+      ],
+      "source": "Antwoordmodel 4 december 2026, alternatief 1"
+    },
+    {
+      "title": "Gewoonterecht na 1550",
+      "prompt": "Beschrijf hoe de positie van het gewoonterecht na 1550 veranderde door centralisatie, codificatie, negentiende-eeuwse kritiek en rechtssociologie.",
+      "rubric": [
+        "Rond 1550: gewoonterecht naast rechtspraak, lokale verordeningen en plakkaten.",
+        "Centralisatie: hogere rechtspraak, vorstelijke regelgeving en homologatie van gewoonten.",
+        "Aanvullende nuance: verhouding met Romeins recht en rationeel natuurrecht.",
+        "Begin negentiende eeuw: codificaties drukken gewoonterecht naar de marge, toepassing slechts voor zover niet strijdig met de wet.",
+        "Kritiek: Holtius en Levy over internationale handelsgewoonten; alternatief Von Savigny en historisch gegroeid recht.",
+        "Rechtssociologie: recht als sociaal verschijnsel; maatschappelijke gewoonten krijgen via open normen opnieuw betekenis."
+      ],
+      "source": "Antwoordmodel 4 december 2026, alternatief 2"
     }
   ]
 }
