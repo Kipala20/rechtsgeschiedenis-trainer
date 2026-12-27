@@ -1,1 +1,16 @@
-
+<!doctype html><html lang="nl"><head><meta charset="utf-8"></head><body style="margin:0;font:12px system-ui;color:#476c67"><span id="status">Opslagmodule actief</span><script>
+(function(){
+const KEY='rg_study_v42_fixed_1';let initialized=false;let lastWritten=-1;
+function send(type, extra){window.parent.postMessage(Object.assign({isStreamlitMessage:true,type:type},extra||{}),'*');}
+function report(){try{let raw=localStorage.getItem(KEY);let value=raw?JSON.parse(raw):null;send('streamlit:setComponentValue',{value:{event:'loaded',payload:value,available:true}});document.getElementById('status').textContent='Browseropslag beschikbaar';}catch(e){send('streamlit:setComponentValue',{value:{event:'loaded',payload:null,available:false}});document.getElementById('status').textContent='Browseropslag niet beschikbaar';}}
+window.addEventListener('message',function(event){let msg=event.data;if(!msg||msg.type!=='streamlit:render')return;let a=msg.args||{};
+if(!initialized){initialized=true;report();}
+if(a.enabled===true && Number.isInteger(a.revision) && a.revision>lastWritten){
+ try{localStorage.setItem(KEY,JSON.stringify(a.payload));lastWritten=a.revision;document.getElementById('status').textContent='Voortgang opgeslagen';}
+ catch(e){document.getElementById('status').textContent='Opslaan mislukt: gebruik reservekopie';}
+}
+send('streamlit:setFrameHeight',{height:30});
+});
+send('streamlit:componentReady',{apiVersion:1});send('streamlit:setFrameHeight',{height:30});
+})();
+</script></body></html>
